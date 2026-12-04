@@ -1,0 +1,145 @@
+namespace ImageClassifier;
+
+partial class MainForm
+{
+    /// <summary>
+    ///  Required designer variable.
+    /// </summary>
+    private System.ComponentModel.IContainer components = null;
+
+    /// <summary>
+    ///  Clean up any resources being used.
+    /// </summary>
+    /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+    protected override void Dispose(bool disposing)
+    {
+        if (disposing && (components != null))
+        {
+            components.Dispose();
+        }
+        base.Dispose(disposing);
+    }
+
+    #region Windows Form Designer generated code
+
+    /// <summary>
+    ///  Required method for Designer support - do not modify
+    ///  the contents of this method with the code editor.
+    /// </summary>
+    private void InitializeComponent()
+    {
+        picImage = new PictureBox();
+        lblFile = new Label();
+        btnSelectImage = new Button();
+        grpResult = new GroupBox();
+        lblConfidence = new Label();
+        lblPrediction = new Label();
+        lblStatus = new Label();
+        ((System.ComponentModel.ISupportInitialize)picImage).BeginInit();
+        grpResult.SuspendLayout();
+        SuspendLayout();
+        //
+        // picImage
+        //
+        picImage.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+        picImage.BackColor = Color.FromArgb(40, 40, 40);
+        picImage.BorderStyle = BorderStyle.FixedSingle;
+        picImage.Location = new Point(12, 12);
+        picImage.Name = "picImage";
+        picImage.Size = new Size(520, 440);
+        picImage.SizeMode = PictureBoxSizeMode.Zoom;
+        picImage.TabIndex = 0;
+        picImage.TabStop = false;
+        //
+        // lblFile
+        //
+        lblFile.Anchor = AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+        lblFile.AutoEllipsis = true;
+        lblFile.ForeColor = Color.DimGray;
+        lblFile.Location = new Point(12, 458);
+        lblFile.Name = "lblFile";
+        lblFile.Size = new Size(520, 20);
+        lblFile.TabIndex = 1;
+        lblFile.Text = "Henüz görüntü seçilmedi.";
+        //
+        // btnSelectImage
+        //
+        btnSelectImage.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+        btnSelectImage.Location = new Point(12, 484);
+        btnSelectImage.Name = "btnSelectImage";
+        btnSelectImage.Size = new Size(140, 32);
+        btnSelectImage.TabIndex = 2;
+        btnSelectImage.Text = "Görüntü Seç...";
+        btnSelectImage.UseVisualStyleBackColor = true;
+        btnSelectImage.Click += btnSelectImage_Click;
+        //
+        // grpResult
+        //
+        grpResult.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Right;
+        grpResult.Controls.Add(lblConfidence);
+        grpResult.Controls.Add(lblPrediction);
+        grpResult.Location = new Point(548, 12);
+        grpResult.Name = "grpResult";
+        grpResult.Size = new Size(340, 504);
+        grpResult.TabIndex = 3;
+        grpResult.TabStop = false;
+        grpResult.Text = "Tahmin Sonucu";
+        //
+        // lblPrediction
+        //
+        lblPrediction.Font = new Font("Segoe UI", 16F, FontStyle.Bold);
+        lblPrediction.Location = new Point(12, 28);
+        lblPrediction.Name = "lblPrediction";
+        lblPrediction.Size = new Size(316, 36);
+        lblPrediction.TabIndex = 0;
+        lblPrediction.Text = "Tahmin: -";
+        //
+        // lblConfidence
+        //
+        lblConfidence.Font = new Font("Segoe UI", 11F);
+        lblConfidence.Location = new Point(12, 66);
+        lblConfidence.Name = "lblConfidence";
+        lblConfidence.Size = new Size(316, 26);
+        lblConfidence.TabIndex = 1;
+        lblConfidence.Text = "Güven: -";
+        //
+        // lblStatus
+        //
+        lblStatus.Anchor = AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
+        lblStatus.BorderStyle = BorderStyle.Fixed3D;
+        lblStatus.Location = new Point(12, 526);
+        lblStatus.Name = "lblStatus";
+        lblStatus.Size = new Size(876, 24);
+        lblStatus.TabIndex = 4;
+        lblStatus.Text = "Hazır";
+        lblStatus.TextAlign = ContentAlignment.MiddleLeft;
+        //
+        // MainForm
+        //
+        AutoScaleDimensions = new SizeF(7F, 15F);
+        AutoScaleMode = AutoScaleMode.Font;
+        ClientSize = new Size(900, 560);
+        Controls.Add(lblStatus);
+        Controls.Add(grpResult);
+        Controls.Add(btnSelectImage);
+        Controls.Add(lblFile);
+        Controls.Add(picImage);
+        MinimumSize = new Size(760, 480);
+        Name = "MainForm";
+        StartPosition = FormStartPosition.CenterScreen;
+        Text = "Görüntü Sınıflandırma (ML.NET)";
+        ((System.ComponentModel.ISupportInitialize)picImage).EndInit();
+        grpResult.ResumeLayout(false);
+        ResumeLayout(false);
+    }
+
+    #endregion
+
+    private PictureBox picImage;
+    private Label lblFile;
+    private Button btnSelectImage;
+    private GroupBox grpResult;
+    private Label lblConfidence;
+    private Label lblPrediction;
+    private Label lblStatus;
+}
