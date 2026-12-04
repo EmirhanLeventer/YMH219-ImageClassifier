@@ -1,0 +1,429 @@
+﻿Veri seti: TensorFlow "flower_photos" (https://storage.googleapis.com/download.tensorflow.org/example_images/flower_photos.tgz)
+Lisans: Creative Commons Attribution 2.0 (https://creativecommons.org/licenses/by/2.0/)
+Her kategoriden ilk 85 resim alindi, uzun kenari 256 piksele kucultuldu. Fotograf sahipleri:
+
+papatya_001.jpg <- daisy/100080576_f52e8ee070_n.jpg CC-BY by mario - https://www.flickr.com/photos/64738468@N00/100080576/
+papatya_002.jpg <- daisy/10140303196_b88d3d6cec.jpg CC-BY by Irene Grassi - https://www.flickr.com/photos/sun_sand_sea/10140303196/
+papatya_003.jpg <- daisy/10172379554_b296050f82_n.jpg CC-BY by Sarah Zucca - https://www.flickr.com/photos/livetocreate_photography/10172379554/
+papatya_004.jpg <- daisy/10172567486_2748826a8b.jpg CC-BY by Sarah Zucca - https://www.flickr.com/photos/livetocreate_photography/10172567486/
+papatya_005.jpg <- daisy/10172636503_21bededa75_n.jpg CC-BY by Sarah Zucca - https://www.flickr.com/photos/livetocreate_photography/10172636503/
+papatya_006.jpg <- daisy/102841525_bd6628ae3c.jpg CC-BY by Randen Pederson - https://www.flickr.com/photos/chefranden/102841525/
+papatya_007.jpg <- daisy/1031799732_e7f4008c03.jpg CC-BY by Audrey - https://www.flickr.com/photos/audreyjm529/1031799732/
+papatya_008.jpg <- daisy/10391248763_1d16681106_n.jpg CC-BY by Petras Gagilas - https://www.flickr.com/photos/gagilas/10391248763/
+papatya_009.jpg <- daisy/10437754174_22ec990b77_m.jpg CC-BY by Holly Victoria Norval - https://www.flickr.com/photos/hollystar47/10437754174/
+papatya_010.jpg <- daisy/10437770546_8bb6f7bdd3_m.jpg CC-BY by Holly Victoria Norval - https://www.flickr.com/photos/hollystar47/10437770546/
+papatya_011.jpg <- daisy/10437929963_bc13eebe0c.jpg CC-BY by Holly Victoria Norval - https://www.flickr.com/photos/hollystar47/10437929963/
+papatya_012.jpg <- daisy/10466290366_cc72e33532.jpg CC-BY by South African Tourism - https://www.flickr.com/photos/south-african-tourism/10466290366/
+papatya_013.jpg <- daisy/10466558316_a7198b87e2.jpg CC-BY by South African Tourism - https://www.flickr.com/photos/south-african-tourism/10466558316/
+papatya_014.jpg <- daisy/10555749515_13a12a026e.jpg CC-BY by Maja Dumat - https://www.flickr.com/photos/blumenbiene/10555749515/
+papatya_015.jpg <- daisy/10555815624_dc211569b0.jpg CC-BY by Maja Dumat - https://www.flickr.com/photos/blumenbiene/10555815624/
+papatya_016.jpg <- daisy/10555826524_423eb8bf71_n.jpg CC-BY by Maja Dumat - https://www.flickr.com/photos/blumenbiene/10555826524/
+papatya_017.jpg <- daisy/10559679065_50d2b16f6d.jpg CC-BY by Susanne Nilsson - https://www.flickr.com/photos/infomastern/10559679065/
+papatya_018.jpg <- daisy/105806915_a9c13e2106_n.jpg CC-BY by Paul Reynolds - https://www.flickr.com/photos/bigtallguy/105806915/
+papatya_019.jpg <- daisy/10712722853_5632165b04.jpg CC-BY by Jan Fidler - https://www.flickr.com/photos/hypotekyfidler/10712722853/
+papatya_020.jpg <- daisy/107592979_aaa9cdfe78_m.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/107592979/
+papatya_021.jpg <- daisy/10770585085_4742b9dac3_n.jpg CC-BY by Thangaraj Kumaravel - https://www.flickr.com/photos/kumaravel/10770585085/
+papatya_022.jpg <- daisy/10841136265_af473efc60.jpg CC-BY by Pavlina Jane - https://www.flickr.com/photos/pavlinajane/10841136265/
+papatya_023.jpg <- daisy/10993710036_2033222c91.jpg CC-BY by South African Tourism - https://www.flickr.com/photos/south-african-tourism/10993710036/
+papatya_024.jpg <- daisy/10993818044_4c19b86c82.jpg CC-BY by South African Tourism - https://www.flickr.com/photos/south-african-tourism/10993818044/
+papatya_025.jpg <- daisy/10994032453_ac7f8d9e2e.jpg CC-BY by South African Tourism - https://www.flickr.com/photos/south-african-tourism/10994032453/
+papatya_026.jpg <- daisy/11023214096_b5b39fab08.jpg CC-BY by Andrew Moore - https://www.flickr.com/photos/andryn2006/11023214096/
+papatya_027.jpg <- daisy/11023272144_fce94401f2_m.jpg CC-BY by Andrew Moore - https://www.flickr.com/photos/andryn2006/11023272144/
+papatya_028.jpg <- daisy/11023277956_8980d53169_m.jpg CC-BY by Andrew Moore - https://www.flickr.com/photos/andryn2006/11023277956/
+papatya_029.jpg <- daisy/11124324295_503f3a0804.jpg CC-BY by Martin Cooper - https://www.flickr.com/photos/m-a-r-t-i-n/11124324295/
+papatya_030.jpg <- daisy/1140299375_3aa7024466.jpg CC-BY by Sean McGrath - https://www.flickr.com/photos/mcgraths/1140299375/
+papatya_031.jpg <- daisy/11439894966_dca877f0cd.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/11439894966/
+papatya_032.jpg <- daisy/1150395827_6f94a5c6e4_n.jpg CC-BY by Brian Glanz - https://www.flickr.com/photos/brianglanz/1150395827/
+papatya_033.jpg <- daisy/11642632_1e7627a2cc.jpg CC-BY by Nick Coombe - https://www.flickr.com/photos/thearchive/11642632/
+papatya_034.jpg <- daisy/11834945233_a53b7a92ac_m.jpg CC-BY by Randen Pederson - https://www.flickr.com/photos/chefranden/11834945233/
+papatya_035.jpg <- daisy/11870378973_2ec1919f12.jpg CC-BY by Marilena Marchese - https://www.flickr.com/photos/marilenamarchese_photography/11870378973/
+papatya_036.jpg <- daisy/11891885265_ccefec7284_n.jpg CC-BY by Hernán Piñera - https://www.flickr.com/photos/hernanpc/11891885265/
+papatya_037.jpg <- daisy/12193032636_b50ae7db35_n.jpg CC-BY by Kai Lehmann [thank you for 530k views :-D] - https://www.flickr.com/photos/kailehmann/12193032636/
+papatya_038.jpg <- daisy/12348343085_d4c396e5b5_m.jpg CC-BY by Chrismatos ♥90% OFF, sorry - https://www.flickr.com/photos/chrismatos/12348343085/
+papatya_039.jpg <- daisy/12585131704_0f64b17059_m.jpg CC-BY by www.tOrange.biz Valdemar Fishmen - https://www.flickr.com/photos/torange-biz/12585131704/
+papatya_040.jpg <- daisy/12601254324_3cb62c254a_m.jpg CC-BY by Louise McLaren - https://www.flickr.com/photos/louisephotography/12601254324/
+papatya_041.jpg <- daisy/1265350143_6e2b276ec9.jpg CC-BY by Jon Bragg - https://www.flickr.com/photos/festivefrog/1265350143/
+papatya_042.jpg <- daisy/12701063955_4840594ea6_n.jpg CC-BY by Lisa Risager - https://www.flickr.com/photos/risager/12701063955/
+papatya_043.jpg <- daisy/1285423653_18926dc2c8_n.jpg CC-BY by dion gillard - https://www.flickr.com/photos/diongillard/1285423653/
+papatya_044.jpg <- daisy/1286274236_1d7ac84efb_n.jpg CC-BY by dion gillard - https://www.flickr.com/photos/diongillard/1286274236/
+papatya_045.jpg <- daisy/12891819633_e4c82b51e8.jpg CC-BY by Pavlina Jane - https://www.flickr.com/photos/pavlinajane/12891819633/
+papatya_046.jpg <- daisy/1299501272_59d9da5510_n.jpg CC-BY by dion gillard - https://www.flickr.com/photos/diongillard/1299501272/
+papatya_047.jpg <- daisy/1306119996_ab8ae14d72_n.jpg CC-BY by Emily - https://www.flickr.com/photos/7738710@N06/1306119996/
+papatya_048.jpg <- daisy/1314069875_da8dc023c6_m.jpg CC-BY by alfaneque - https://www.flickr.com/photos/76623287@N00/1314069875/
+papatya_049.jpg <- daisy/1342002397_9503c97b49.jpg CC-BY by Audrey - https://www.flickr.com/photos/audreyjm529/1342002397/
+papatya_050.jpg <- daisy/134372449_0f7166d96c_n.jpg CC-BY by sophie & cie - https://www.flickr.com/photos/biscotte/134372449/
+papatya_051.jpg <- daisy/134409839_71069a95d1_m.jpg CC-BY by marcusrg - https://www.flickr.com/photos/canoafurada/134409839/
+papatya_052.jpg <- daisy/1344985627_c3115e2d71_n.jpg CC-BY by dion gillard - https://www.flickr.com/photos/diongillard/1344985627/
+papatya_053.jpg <- daisy/13491959645_2cd9df44d6_n.jpg CC-BY by Gabriela Fab - https://www.flickr.com/photos/59882593@N05/13491959645/
+papatya_054.jpg <- daisy/1354396826_2868631432_m.jpg CC-BY by Liam Moloney - https://www.flickr.com/photos/tir_na_nog/1354396826/
+papatya_055.jpg <- daisy/1355787476_32e9f2a30b.jpg CC-BY by Audrey - https://www.flickr.com/photos/audreyjm529/1355787476/
+papatya_056.jpg <- daisy/13583238844_573df2de8e_m.jpg CC-BY by Irene Grassi - https://www.flickr.com/photos/sun_sand_sea/13583238844/
+papatya_057.jpg <- daisy/1374193928_a52320eafa.jpg CC-BY by Audrey - https://www.flickr.com/photos/audreyjm529/1374193928/
+papatya_058.jpg <- daisy/13826249325_f61cb15f86_n.jpg CC-BY by Sandra - https://www.flickr.com/photos/sandrasworld/13826249325/
+papatya_059.jpg <- daisy/13901930939_a7733c03f0_n.jpg CC-BY by Stiller Beobachter - https://www.flickr.com/photos/a-herzog/13901930939/
+papatya_060.jpg <- daisy/1392131677_116ec04751.jpg CC-BY by Audrey - https://www.flickr.com/photos/audreyjm529/1392131677/
+papatya_061.jpg <- daisy/1392946544_115acbb2d9.jpg CC-BY by Audrey - https://www.flickr.com/photos/audreyjm529/1392946544/
+papatya_062.jpg <- daisy/13953307149_f8de6a768c_m.jpg CC-BY by Calvin Smith - https://www.flickr.com/photos/calvinsmith/13953307149/
+papatya_063.jpg <- daisy/1396526833_fb867165be_n.jpg CC-BY by dion gillard - https://www.flickr.com/photos/diongillard/1396526833/
+papatya_064.jpg <- daisy/13977181862_f8237b6b52.jpg CC-BY by Mike Krüger - https://www.flickr.com/photos/memoryleakx/13977181862/
+papatya_065.jpg <- daisy/14021430525_e06baf93a9.jpg CC-BY by Juanedc - https://www.flickr.com/photos/juanedc/14021430525/
+papatya_066.jpg <- daisy/14073784469_ffb12f3387_n.jpg CC-BY by Bridget Leyendecker - https://www.flickr.com/photos/b_leyende/14073784469/
+papatya_067.jpg <- daisy/14087947408_9779257411_n.jpg CC-BY by DncnH - https://www.flickr.com/photos/duncanh1/14087947408/
+papatya_068.jpg <- daisy/14088053307_1a13a0bf91_n.jpg CC-BY by DncnH - https://www.flickr.com/photos/duncanh1/14088053307/
+papatya_069.jpg <- daisy/14114116486_0bb6649bc1_m.jpg CC-BY by Margaux-Marguerite Duquesnoy - https://www.flickr.com/photos/124559226@N08/14114116486/
+papatya_070.jpg <- daisy/14147016029_8d3cf2414e.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/14147016029/
+papatya_071.jpg <- daisy/14163875973_467224aaf5_m.jpg CC-BY by Margaux-Marguerite Duquesnoy - https://www.flickr.com/photos/124559226@N08/14163875973/
+papatya_072.jpg <- daisy/14167534527_781ceb1b7a_n.jpg CC-BY by Rubén Díaz Caviedes - https://www.flickr.com/photos/59268554@N05/14167534527/
+papatya_073.jpg <- daisy/14167543177_cd36b54ac6_n.jpg CC-BY by Rubén Díaz Caviedes - https://www.flickr.com/photos/59268554@N05/14167543177/
+papatya_074.jpg <- daisy/14219214466_3ca6104eae_m.jpg CC-BY by Allison Brown - https://www.flickr.com/photos/behinddreaming/14219214466/
+papatya_075.jpg <- daisy/14221836990_90374e6b34.jpg CC-BY by DaveBleasdale - https://www.flickr.com/photos/sidelong/14221836990/
+papatya_076.jpg <- daisy/14221848160_7f0a37c395.jpg CC-BY by DaveBleasdale - https://www.flickr.com/photos/sidelong/14221848160/
+papatya_077.jpg <- daisy/14245834619_153624f836.jpg CC-BY by taymtaym - https://www.flickr.com/photos/taymtaym/14245834619/
+papatya_078.jpg <- daisy/14264136211_9531fbc144.jpg CC-BY by Hernán Piñera - https://www.flickr.com/photos/hernanpc/14264136211/
+papatya_079.jpg <- daisy/14272874304_47c0a46f5a.jpg CC-BY by DncnH - https://www.flickr.com/photos/duncanh1/14272874304/
+papatya_080.jpg <- daisy/14307766919_fac3c37a6b_m.jpg CC-BY by r. nial bradshaw - https://www.flickr.com/photos/zionfiction/14307766919/
+test_papatya_1.jpg <- daisy/14330343061_99478302d4_m.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/14330343061/
+test_papatya_2.jpg <- daisy/14332947164_9b13513c71_m.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/14332947164/
+test_papatya_3.jpg <- daisy/14333681205_a07c9f1752_m.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/14333681205/
+test_papatya_4.jpg <- daisy/14350958832_29bdd3a254.jpg CC-BY by Mats Hagwall - https://www.flickr.com/photos/hagwall/14350958832/
+test_papatya_5.jpg <- daisy/14354051035_1037b30421_n.jpg CC-BY by Rubén Díaz Caviedes - https://www.flickr.com/photos/59268554@N05/14354051035/
+karahindiba_001.jpg <- dandelion/10043234166_e6dd915111_n.jpg CC-BY by Vlastimil Koutecký - https://www.flickr.com/photos/vlastimil_koutecky/10043234166/
+karahindiba_002.jpg <- dandelion/10200780773_c6051a7d71_n.jpg CC-BY by waferboard - https://www.flickr.com/photos/waferboard/10200780773/
+karahindiba_003.jpg <- dandelion/10294487385_92a0676c7d_m.jpg CC-BY by quapan - https://www.flickr.com/photos/hinkelstone/10294487385/
+karahindiba_004.jpg <- dandelion/10437652486_aa86c14985.jpg CC-BY by Holly Victoria Norval - https://www.flickr.com/photos/hollystar47/10437652486/
+karahindiba_005.jpg <- dandelion/10443973_aeb97513fc_m.jpg CC-BY by Kurt Nordstrom - https://www.flickr.com/photos/afroswede/10443973/
+karahindiba_006.jpg <- dandelion/10477378514_9ffbcec4cf_m.jpg CC-BY by Ryan Hodnett - https://www.flickr.com/photos/ryanhodnett/10477378514/
+karahindiba_007.jpg <- dandelion/10486992895_20b344ce2d_n.jpg CC-BY by Manfred Moitzi - https://www.flickr.com/photos/mozman7/10486992895/
+karahindiba_008.jpg <- dandelion/10617162044_8740d4dd9f_n.jpg CC-BY by Ryan Hodnett - https://www.flickr.com/photos/ryanhodnett/10617162044/
+karahindiba_009.jpg <- dandelion/10617191174_9a01753241_n.jpg CC-BY by Ryan Hodnett - https://www.flickr.com/photos/ryanhodnett/10617191174/
+karahindiba_010.jpg <- dandelion/10683189_bd6e371b97.jpg CC-BY by Serena - https://www.flickr.com/photos/zenera/10683189/
+karahindiba_011.jpg <- dandelion/1074999133_1e4a1e042e.jpg CC-BY by Enrique Dans - https://www.flickr.com/photos/edans/1074999133/
+karahindiba_012.jpg <- dandelion/10777398353_5a20bb218c.jpg CC-BY by Emanuele Spies - https://www.flickr.com/photos/eumanuxa/10777398353/
+karahindiba_013.jpg <- dandelion/10778387133_9141024b10.jpg CC-BY by Artur (RUS) Potosi - https://www.flickr.com/photos/arturtula/10778387133/
+karahindiba_014.jpg <- dandelion/10779476016_9130714dc0.jpg CC-BY by Markus Grossalber - https://www.flickr.com/photos/tschiae/10779476016/
+karahindiba_015.jpg <- dandelion/1080179756_5f05350a59.jpg CC-BY by John Haslam - https://www.flickr.com/photos/foxypar4/1080179756/
+karahindiba_016.jpg <- dandelion/10828951106_c3cd47983f.jpg CC-BY by James Gayaldo - https://www.flickr.com/photos/jamesgayaldophotography/10828951106/
+karahindiba_017.jpg <- dandelion/10919961_0af657c4e8.jpg CC-BY by Serena - https://www.flickr.com/photos/zenera/10919961/
+karahindiba_018.jpg <- dandelion/10946896405_81d2d50941_m.jpg CC-BY by Gytha69 - https://www.flickr.com/photos/76255570@N03/10946896405/
+karahindiba_019.jpg <- dandelion/11124381625_24b17662bd_n.jpg CC-BY by frankieleon - https://www.flickr.com/photos/armydre2008/11124381625/
+karahindiba_020.jpg <- dandelion/1128626197_3f52424215_n.jpg CC-BY by Benjamin Esham - https://www.flickr.com/photos/bdesham/1128626197/
+karahindiba_021.jpg <- dandelion/11296320473_1d9261ddcb.jpg CC-BY by Alexandra E Rust - https://www.flickr.com/photos/aerust/11296320473/
+karahindiba_022.jpg <- dandelion/11405573_24a8a838cc_n.jpg CC-BY by Nate Steiner - https://www.flickr.com/photos/nate/11405573/
+karahindiba_023.jpg <- dandelion/11465213433_847c4fa261.jpg CC-BY by Tim Strater - https://www.flickr.com/photos/stuutje/11465213433/
+karahindiba_024.jpg <- dandelion/11545123_50a340b473_m.jpg CC-BY by Michael - https://www.flickr.com/photos/mikefats/11545123/
+karahindiba_025.jpg <- dandelion/11595255065_d9550012fc.jpg CC-BY by Josh Meek - https://www.flickr.com/photos/jmeekphotography/11595255065/
+karahindiba_026.jpg <- dandelion/11768468623_9399b5111b_n.jpg CC-BY by Marvin Smith - https://www.flickr.com/photos/60053822@N00/11768468623/
+karahindiba_027.jpg <- dandelion/11775820493_10fedf4bff_n.jpg CC-BY by 夏爱克 - https://www.flickr.com/photos/around_the_corner/11775820493/
+karahindiba_028.jpg <- dandelion/1193386857_3ae53574f2_m.jpg CC-BY by John Haslam - https://www.flickr.com/photos/foxypar4/1193386857/
+karahindiba_029.jpg <- dandelion/1195255751_d58b3d3076.jpg CC-BY by E Photos - https://www.flickr.com/photos/ephoto/1195255751/
+karahindiba_030.jpg <- dandelion/12094442595_297494dba4_m.jpg CC-BY https://www.flickr.com/photos/joekmartin/ - by Joe  Martin
+karahindiba_031.jpg <- dandelion/1241011700_261ae180ca.jpg CC-BY by Noël Zia Lee - https://www.flickr.com/photos/noelzialee/1241011700/
+karahindiba_032.jpg <- dandelion/126012913_edf771c564_n.jpg CC-BY by JoshuaDavisPhotography - https://www.flickr.com/photos/articnomad/126012913/
+karahindiba_033.jpg <- dandelion/1273326361_b90ea56d0d_m.jpg CC-BY by John Haslam - https://www.flickr.com/photos/foxypar4/1273326361/
+karahindiba_034.jpg <- dandelion/129019877_8eea2978ca_m.jpg CC-BY by Kate Mereand-Sinha - https://www.flickr.com/photos/katmere/129019877/
+karahindiba_035.jpg <- dandelion/1297972485_33266a18d9.jpg CC-BY by Noël Zia Lee - https://www.flickr.com/photos/noelzialee/1297972485/
+karahindiba_036.jpg <- dandelion/12998979765_3de89e7195_n.jpg CC-BY by Oudus - https://www.flickr.com/photos/oudus/12998979765/
+karahindiba_037.jpg <- dandelion/130733200_fbe28eea19.jpg CC-BY by Jeff Kubina - https://www.flickr.com/photos/kubina/130733200/
+karahindiba_038.jpg <- dandelion/13290033_ebd7c7abba_n.jpg CC-BY by Jan Tik - https://www.flickr.com/photos/jantik/13290033/
+karahindiba_039.jpg <- dandelion/13331969914_890082d898_n.jpg CC-BY by Lis B - https://www.flickr.com/photos/lismbphotos/13331969914/
+karahindiba_040.jpg <- dandelion/13386618495_3df1f1330d.jpg CC-BY by Ivan Spasenovic - https://www.flickr.com/photos/asashoryu/13386618495/
+karahindiba_041.jpg <- dandelion/13471273823_4800ca8eec.jpg CC-BY by Erich Ferdinand - https://www.flickr.com/photos/erix/13471273823/
+karahindiba_042.jpg <- dandelion/1353279846_7e6b87606d.jpg CC-BY by Laura - https://www.flickr.com/photos/tigergirl/1353279846/
+karahindiba_043.jpg <- dandelion/13560152823_9da5e48c87_m.jpg CC-BY by Irene Grassi - https://www.flickr.com/photos/sun_sand_sea/13560152823/
+karahindiba_044.jpg <- dandelion/136011860_44ca0b2835_n.jpg CC-BY by Bill Tyne - https://www.flickr.com/photos/-wit-/136011860/
+karahindiba_045.jpg <- dandelion/13651218133_b6eb8e7ed2_m.jpg CC-BY by quapan - https://www.flickr.com/photos/hinkelstone/13651218133/
+karahindiba_046.jpg <- dandelion/13652698934_d258a6ee8c.jpg CC-BY by I Need Stock Photos - https://www.flickr.com/photos/ineedstockphotos/13652698934/
+karahindiba_047.jpg <- dandelion/13675534854_03caf51644_m.jpg CC-BY by teteria sonnna - https://www.flickr.com/photos/sonnnateteria/13675534854/
+karahindiba_048.jpg <- dandelion/136999986_e410a68efb_n.jpg CC-BY by JoshuaDavisPhotography - https://www.flickr.com/photos/articnomad/136999986/
+karahindiba_049.jpg <- dandelion/13734221225_0e04edc6b6.jpg CC-BY by Nicolas Raymond - https://www.flickr.com/photos/82955120@N05/13734221225/
+karahindiba_050.jpg <- dandelion/13807932364_673b7f1c1c_n.jpg CC-BY by Wanna Be Creative - https://www.flickr.com/photos/ttrimm/13807932364/
+karahindiba_051.jpg <- dandelion/138132145_782763b84f_m.jpg CC-BY by Hisakuni Fujimoto - https://www.flickr.com/photos/hisa/138132145/
+karahindiba_052.jpg <- dandelion/138166590_47c6cb9dd0.jpg CC-BY by Andy / Andrew Fogg - https://www.flickr.com/photos/ndrwfgg/138166590/
+karahindiba_053.jpg <- dandelion/1386449001_5d6da6bde6.jpg CC-BY by Bahador - https://www.flickr.com/photos/bahadorjn/1386449001/
+karahindiba_054.jpg <- dandelion/13881700933_69a750d418_n.jpg CC-BY by Lilian - https://www.flickr.com/photos/photographingfairies/13881700933/
+karahindiba_055.jpg <- dandelion/13887031789_97437f246b.jpg CC-BY by John Tann - https://www.flickr.com/photos/31031835@N08/13887031789/
+karahindiba_056.jpg <- dandelion/13887066460_64156a9021.jpg CC-BY by John Tann - https://www.flickr.com/photos/31031835@N08/13887066460/
+karahindiba_057.jpg <- dandelion/13897156242_dca5d93075_m.jpg CC-BY by BMiz - https://www.flickr.com/photos/benmizen/13897156242/
+karahindiba_058.jpg <- dandelion/13900486390_5a25785645_n.jpg CC-BY by anne arnould - https://www.flickr.com/photos/anne_arnould/13900486390/
+karahindiba_059.jpg <- dandelion/13910677675_4900fa3dbf_n.jpg CC-BY by Matthew Paul Argall - https://www.flickr.com/photos/79157069@N03/13910677675/
+karahindiba_060.jpg <- dandelion/139124974_9e3ba69f6c.jpg CC-BY by Jannes Pockele - https://www.flickr.com/photos/jpockele/139124974/
+karahindiba_061.jpg <- dandelion/13916196427_50a611008f.jpg CC-BY by Paul van de Velde - https://www.flickr.com/photos/dordrecht-holland/13916196427/
+karahindiba_062.jpg <- dandelion/13920113_f03e867ea7_m.jpg CC-BY by Keith Hall - https://www.flickr.com/photos/fire_brace/13920113/
+karahindiba_063.jpg <- dandelion/13942846777_5571a6b0a1_n.jpg CC-BY by Thomas - https://www.flickr.com/photos/boretom/13942846777/
+karahindiba_064.jpg <- dandelion/13946048982_4e6ec56987.jpg CC-BY by BK - https://www.flickr.com/photos/pictoquotes/13946048982/
+karahindiba_065.jpg <- dandelion/13967344688_aa629dcdee_n.jpg CC-BY by Eric Kilby - https://www.flickr.com/photos/ekilby/13967344688/
+karahindiba_066.jpg <- dandelion/13968424321_1d89b33a9f_n.jpg CC-BY by Irene Grassi - https://www.flickr.com/photos/sun_sand_sea/13968424321/
+karahindiba_067.jpg <- dandelion/14002252932_64d5cbdac7.jpg CC-BY by Gregorio Puga Bailón - https://www.flickr.com/photos/celteverett/14002252932/
+karahindiba_068.jpg <- dandelion/14003401241_543535b385.jpg CC-BY by Marcus Raitner - https://www.flickr.com/photos/marcusraitner/14003401241/
+karahindiba_069.jpg <- dandelion/14012247974_69ac128799.jpg CC-BY by anika - https://www.flickr.com/photos/die_ani/14012247974/
+karahindiba_070.jpg <- dandelion/14019781123_ea0f8722d4_n.jpg CC-BY by diastème (Sarah Giboni) - https://www.flickr.com/photos/sahlameche/14019781123/
+karahindiba_071.jpg <- dandelion/14021281124_89cc388eac_n.jpg CC-BY by Shaun Fisher - https://www.flickr.com/photos/87007001@N04/14021281124/
+karahindiba_072.jpg <- dandelion/14048849371_ec9dbafaeb_m.jpg CC-BY by Machiel van Zanten - https://www.flickr.com/photos/zanten/14048849371/
+karahindiba_073.jpg <- dandelion/14053173516_a00150a919_m.jpg CC-BY by UnknownNet Photography - https://www.flickr.com/photos/threar/14053173516/
+karahindiba_074.jpg <- dandelion/14053397367_75cba846eb_n.jpg CC-BY by Janice Marie Foote - https://www.flickr.com/photos/jmf1007/14053397367/
+karahindiba_075.jpg <- dandelion/14058811536_f29cd7bd58_n.jpg CC-BY by Blondinrikard Fröberg - https://www.flickr.com/photos/blondinrikard/14058811536/
+karahindiba_076.jpg <- dandelion/14060367700_fe87e99b6a_m.jpg CC-BY by jenny downing - https://www.flickr.com/photos/jenny-pics/14060367700/
+karahindiba_077.jpg <- dandelion/14065420729_9b388bf7cb_m.jpg CC-BY by Thomas - https://www.flickr.com/photos/boretom/14065420729/
+karahindiba_078.jpg <- dandelion/14070457521_8eb41f65fa.jpg CC-BY by John Tann - https://www.flickr.com/photos/31031835@N08/14070457521/
+karahindiba_079.jpg <- dandelion/14070463051_86ab57ab36.jpg CC-BY by John Tann - https://www.flickr.com/photos/31031835@N08/14070463051/
+karahindiba_080.jpg <- dandelion/14076873230_d0bd53b220.jpg CC-BY by Thomas Quine - https://www.flickr.com/photos/quinet/14076873230/
+test_karahindiba_1.jpg <- dandelion/14084345111_8a4cb05a31.jpg CC-BY by Marcus Raitner - https://www.flickr.com/photos/marcusraitner/14084345111/
+test_karahindiba_2.jpg <- dandelion/14085038920_2ee4ce8a8d.jpg CC-BY by Thomas Quine - https://www.flickr.com/photos/quinet/14085038920/
+test_karahindiba_3.jpg <- dandelion/14093744313_b66bc95072.jpg CC-BY by John Tann - https://www.flickr.com/photos/31031835@N08/14093744313/
+test_karahindiba_4.jpg <- dandelion/14093789753_f0f1acdb57.jpg CC-BY by John Tann - https://www.flickr.com/photos/31031835@N08/14093789753/
+test_karahindiba_5.jpg <- dandelion/140951103_69847c0b7c.jpg CC-BY by sarah - https://www.flickr.com/photos/81143208@N00/140951103/
+gul_001.jpg <- roses/10090824183_d02c613f10_m.jpg CC-BY by Von Fumetti - https://www.flickr.com/photos/104286287@N06/10090824183/
+gul_002.jpg <- roses/102501987_3cdb8e5394_n.jpg CC-BY by Elaine with Grey Cats - https://www.flickr.com/photos/elainegreycats/102501987/
+gul_003.jpg <- roses/10503217854_e66a804309.jpg CC-BY by Sonny Abesamis - https://www.flickr.com/photos/enerva/10503217854/
+gul_004.jpg <- roses/10894627425_ec76bbc757_n.jpg CC-BY by Wonderlane - https://www.flickr.com/photos/wonderlane/10894627425/
+gul_005.jpg <- roses/110472418_87b6a3aa98_m.jpg CC-BY by Aart van Bezooyen - https://www.flickr.com/photos/materialboy/110472418/
+gul_006.jpg <- roses/11102341464_508d558dfc_n.jpg CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/11102341464/
+gul_007.jpg <- roses/11233672494_d8bf0a3dbf_n.jpg CC-BY by Mike  Sinko - https://www.flickr.com/photos/mikesinko/11233672494/
+gul_008.jpg <- roses/11694025703_9a906fedc1_n.jpg CC-BY by Prayitno / Thank you for (9 millions +) views - https://www.flickr.com/photos/prayitnophotography/11694025703/
+gul_009.jpg <- roses/118974357_0faa23cce9_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/118974357/
+gul_010.jpg <- roses/11944957684_2cc806276e.jpg CC-BY by Virginia McMillan - https://www.flickr.com/photos/27614859@N04/11944957684/
+gul_011.jpg <- roses/12045735155_42547ce4e9_n.jpg CC-BY by Prayitno / Thank you for (9 millions +) views - https://www.flickr.com/photos/prayitnophotography/12045735155/
+gul_012.jpg <- roses/12165480946_c4a3fe182d_n.jpg CC-BY by Prayitno / Thank you for (9 millions +) views - https://www.flickr.com/photos/prayitnophotography/12165480946/
+gul_013.jpg <- roses/12202373204_34fb07205b.jpg CC-BY by Soumyadeep Paul - https://www.flickr.com/photos/soumya_p/12202373204/
+gul_014.jpg <- roses/12238827553_cf427bfd51_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/12238827553/
+gul_015.jpg <- roses/12240165555_98625b1e88_n.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/12240165555/
+gul_016.jpg <- roses/12240303_80d87f77a3_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/12240303/
+gul_017.jpg <- roses/12240577184_b0de0e53ea_n.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/12240577184/
+gul_018.jpg <- roses/12243068283_ee4c2683e2_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/12243068283/
+gul_019.jpg <- roses/12243069253_e512464095_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/12243069253/
+gul_020.jpg <- roses/123128873_546b8b7355_n.jpg CC-BY by Lall - https://www.flickr.com/photos/50034763@N00/123128873/
+gul_021.jpg <- roses/12323085443_8ac0cdb713_n.jpg CC-BY by Prayitno / Thank you for (9 millions +) views - https://www.flickr.com/photos/prayitnophotography/12323085443/
+gul_022.jpg <- roses/12338444334_72fcc2fc58_m.jpg CC-BY by Jan Fidler - https://www.flickr.com/photos/hypotekyfidler/12338444334/
+gul_023.jpg <- roses/12395698413_c0388278f7.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/12395698413/
+gul_024.jpg <- roses/12406229175_82e2ac649c_n.jpg CC-BY by Taryn Nefdt - https://www.flickr.com/photos/taryn_nefdt/12406229175/
+gul_025.jpg <- roses/12406418663_af20dc225f_n.jpg CC-BY by Taryn Nefdt - https://www.flickr.com/photos/taryn_nefdt/12406418663/
+gul_026.jpg <- roses/12407768513_3440238148_n.jpg CC-BY by Taryn Nefdt - https://www.flickr.com/photos/taryn_nefdt/12407768513/
+gul_027.jpg <- roses/12434194695_a7c4e73c6b_n.jpg CC-BY by Renaud Camus - https://www.flickr.com/photos/renaud-camus/12434194695/
+gul_028.jpg <- roses/12450781274_eb78723921.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/12450781274/
+gul_029.jpg <- roses/12562723334_a2e0a9e3c8_n.jpg CC-BY by Winniepix - https://www.flickr.com/photos/winnie_pix/12562723334/
+gul_030.jpg <- roses/12572786553_634868f7f2_n.jpg CC-BY by maf04 - https://www.flickr.com/photos/maf04/12572786553/
+gul_031.jpg <- roses/13231224664_4af5293a37.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/13231224664/
+gul_032.jpg <- roses/13235124703_a7e1266e44.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/13235124703/
+gul_033.jpg <- roses/13264214185_d6aa79b3bd.jpg CC-BY by Patrik Nygren - https://www.flickr.com/photos/lattefarsan/13264214185/
+gul_034.jpg <- roses/13279526615_a3b0059bec.jpg CC-BY by Mark Engelbrecht - https://www.flickr.com/photos/menegue/13279526615/
+gul_035.jpg <- roses/13342823005_16d3df58df_n.jpg CC-BY by Mark Engelbrecht - https://www.flickr.com/photos/menegue/13342823005/
+gul_036.jpg <- roses/1392579828_ab5a139052.jpg CC-BY by Sharon Mollerus - https://www.flickr.com/photos/clairity/1392579828/
+gul_037.jpg <- roses/13929462317_96342a9a44.jpg CC-BY by maf04 - https://www.flickr.com/photos/maf04/13929462317/
+gul_038.jpg <- roses/13979889721_42a59ca9fa_m.jpg CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/13979889721/
+gul_039.jpg <- roses/14001990976_bd2da42dbc.jpg CC-BY by Jean L. - https://www.flickr.com/photos/yourcastlesdecor/14001990976/
+gul_040.jpg <- roses/14019883858_e5d2a0ec10_n.jpg CC-BY by marie romantica - https://www.flickr.com/photos/marie_paule/14019883858/
+gul_041.jpg <- roses/1402130395_0b89d76029.jpg CC-BY by Audrey - https://www.flickr.com/photos/audreyjm529/1402130395/
+gul_042.jpg <- roses/14107161906_5737e0e4ec.jpg CC-BY by maf04 - https://www.flickr.com/photos/maf04/14107161906/
+gul_043.jpg <- roses/14145188939_b4de638bd3_n.jpg CC-BY by Maja Dumat - https://www.flickr.com/photos/blumenbiene/14145188939/
+gul_044.jpg <- roses/14154164774_3b39d36778.jpg CC-BY by Ralph Daily - https://www.flickr.com/photos/ralphandjenny/14154164774/
+gul_045.jpg <- roses/14166797345_d2ab9da518.jpg CC-BY by Colby Stopa - https://www.flickr.com/photos/photographybycolby/14166797345/
+gul_046.jpg <- roses/14172324538_2147808483_n.jpg CC-BY by Boris Kasimov - https://www.flickr.com/photos/kasio69/14172324538/
+gul_047.jpg <- roses/14176042519_5792b37555.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/14176042519/
+gul_048.jpg <- roses/14221192676_eb8c89a7d6_n.jpg CC-BY by maf04 - https://www.flickr.com/photos/maf04/14221192676/
+gul_049.jpg <- roses/14267691818_301aceda07.jpg CC-BY by Blondinrikard Fröberg - https://www.flickr.com/photos/blondinrikard/14267691818/
+gul_050.jpg <- roses/14312910041_b747240d56_n.jpg CC-BY by T.Kiya - https://www.flickr.com/photos/cq-biker/14312910041/
+gul_051.jpg <- roses/14381787252_e8e12e277a_n.jpg CC-BY by Helgi Halldórsson - https://www.flickr.com/photos/8058853@N06/14381787252/
+gul_052.jpg <- roses/14408977935_a397e796b8_m.jpg CC-BY by Kristine Paulus - https://www.flickr.com/photos/kpaulus/14408977935/
+gul_053.jpg <- roses/14414100710_753a36fce9.jpg CC-BY by Phil Roeder - https://www.flickr.com/photos/tabor-roeder/14414100710/
+gul_054.jpg <- roses/14414117598_cf70df30de.jpg CC-BY by Phil Roeder - https://www.flickr.com/photos/tabor-roeder/14414117598/
+gul_055.jpg <- roses/14414123198_24606fb32d.jpg CC-BY by Phil Roeder - https://www.flickr.com/photos/tabor-roeder/14414123198/
+gul_056.jpg <- roses/1445228333_59a07e0801.jpg CC-BY by Aaron Phillips - https://www.flickr.com/photos/ampphoto/1445228333/
+gul_057.jpg <- roses/1446090416_f0cad5fde4.jpg CC-BY by Aaron Phillips - https://www.flickr.com/photos/ampphoto/1446090416/
+gul_058.jpg <- roses/1446097778_97149b8362.jpg CC-BY by Aaron Phillips - https://www.flickr.com/photos/ampphoto/1446097778/
+gul_059.jpg <- roses/14494590921_3bb1dc7b88_n.jpg CC-BY by LilyRose97 - https://www.flickr.com/photos/11747587@N08/14494590921/
+gul_060.jpg <- roses/14510185271_b5d75dd98e_n.jpg CC-BY by Matteo Accattino - https://www.flickr.com/photos/ilmed/14510185271/
+gul_061.jpg <- roses/14573732424_1bb91e2e42_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/14573732424/
+gul_062.jpg <- roses/145862135_ab710de93c_n.jpg CC-BY by ruurmo - https://www.flickr.com/photos/rufino_uribe/145862135/
+gul_063.jpg <- roses/14597445311_8acb60247e.jpg CC-BY by Phil Roeder - https://www.flickr.com/photos/tabor-roeder/14597445311/
+gul_064.jpg <- roses/1461381091_aaaa663bbe_n.jpg CC-BY by Cristian Bortes - https://www.flickr.com/photos/bortescristian/1461381091/
+gul_065.jpg <- roses/14683774134_6367640585.jpg CC-BY by greyloch - https://www.flickr.com/photos/greyloch/14683774134/
+gul_066.jpg <- roses/14687731322_5613f76353.jpg CC-BY by greyloch - https://www.flickr.com/photos/greyloch/14687731322/
+gul_067.jpg <- roses/1469726748_f359f4a8c5.jpg CC-BY by Clyde Robinson - https://www.flickr.com/photos/crobj/1469726748/
+gul_068.jpg <- roses/14747962886_2bff6bb323_m.jpg CC-BY by Julie anne Johnson - https://www.flickr.com/photos/pyride/14747962886/
+gul_069.jpg <- roses/14810868100_87eb739f26_m.jpg CC-BY by Swallowtail Garden Seeds - https://www.flickr.com/photos/swallowtailgardenseeds/14810868100/
+gul_070.jpg <- roses/1485142251_ca89254442.jpg CC-BY by Karen - https://www.flickr.com/photos/56832361@N00/1485142251/
+gul_071.jpg <- roses/14880561916_79aeb812fd_n.jpg CC-BY by Manu Praba - https://www.flickr.com/photos/manu_praba_dissanayake/14880561916/
+gul_072.jpg <- roses/14943194730_f48b4d4547_n.jpg CC-BY by Magnus Johansson - https://www.flickr.com/photos/120374925@N06/14943194730/
+gul_073.jpg <- roses/14970973709_968910640e_n.jpg CC-BY by naturalflow - https://www.flickr.com/photos/vizpix/14970973709/
+gul_074.jpg <- roses/14982802401_a3dfb22afb.jpg CC-BY by Mark Engelbrecht - https://www.flickr.com/photos/menegue/14982802401/
+gul_075.jpg <- roses/14993880427_95d0f27257.jpg CC-BY by Iqbal Osman - https://www.flickr.com/photos/82066314@N06/14993880427/
+gul_076.jpg <- roses/15011625580_7974c44bce.jpg CC-BY by Magnus Johansson - https://www.flickr.com/photos/120374925@N06/15011625580/
+gul_077.jpg <- roses/15032112248_30c5284e54_n.jpg CC-BY by Iqbal Osman - https://www.flickr.com/photos/82066314@N06/15032112248/
+gul_078.jpg <- roses/15060816740_68e1b2c31b.jpg CC-BY by Micolo J - https://www.flickr.com/photos/robin1966/15060816740/
+gul_079.jpg <- roses/15061894841_e5aca59ecd_n.jpg CC-BY by Torquay Palms - https://www.flickr.com/photos/torquay-palms/15061894841/
+gul_080.jpg <- roses/15094168139_8f636ffa1d_n.jpg CC-BY by Magnus Johansson - https://www.flickr.com/photos/120374925@N06/15094168139/
+test_gul_1.jpg <- roses/15104537437_f6730b38c3_n.jpg CC-BY by Iqbal Osman - https://www.flickr.com/photos/82066314@N06/15104537437/
+test_gul_2.jpg <- roses/15172358234_28706749a5.jpg CC-BY by plaisanter~ - https://www.flickr.com/photos/plaisanter/15172358234/
+test_gul_3.jpg <- roses/15174615529_144ae28bdb_n.jpg CC-BY by Iqbal Osman - https://www.flickr.com/photos/82066314@N06/15174615529/
+test_gul_4.jpg <- roses/15184419268_7230e9728e.jpg CC-BY by Micolo J - https://www.flickr.com/photos/robin1966/15184419268/
+test_gul_5.jpg <- roses/15186434972_e353da940a.jpg CC-BY by Golf Resort Achental Team - https://www.flickr.com/photos/chiemseehotel/15186434972/
+aycicegi_001.jpg <- sunflowers/1008566138_6927679c8a.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/1008566138/
+aycicegi_002.jpg <- sunflowers/1022552002_2b93faf9e7_n.jpg CC-BY by emerson12 - https://www.flickr.com/photos/emerson12/1022552002/
+aycicegi_003.jpg <- sunflowers/1022552036_67d33d5bd8_n.jpg CC-BY by emerson12 - https://www.flickr.com/photos/emerson12/1022552036/
+aycicegi_004.jpg <- sunflowers/10386503264_e05387e1f7_m.jpg CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/10386503264/
+aycicegi_005.jpg <- sunflowers/10386522775_4f8c616999_m.jpg CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/10386522775/
+aycicegi_006.jpg <- sunflowers/10386525005_fd0b7d6c55_n.jpg CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/10386525005/
+aycicegi_007.jpg <- sunflowers/10386525695_2c38fea555_n.jpg CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/10386525695/
+aycicegi_008.jpg <- sunflowers/10386540106_1431e73086_m.jpg CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/10386540106/
+aycicegi_009.jpg <- sunflowers/10386540696_0a95ee53a8_n.jpg CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/10386540696/
+aycicegi_010.jpg <- sunflowers/10386702973_e74a34c806_n.jpg CC-BY by Don Graham - https://www.flickr.com/photos/23155134@N06/10386702973/
+aycicegi_011.jpg <- sunflowers/1043442695_4556c4c13d_n.jpg CC-BY by matze_ott - https://www.flickr.com/photos/matze_ott/1043442695/
+aycicegi_012.jpg <- sunflowers/1044296388_912143e1d4.jpg CC-BY by matze_ott - https://www.flickr.com/photos/matze_ott/1044296388/
+aycicegi_013.jpg <- sunflowers/1064662314_c5a7891b9f_m.jpg CC-BY by Edward Webb - https://www.flickr.com/photos/crazyeddie/1064662314/
+aycicegi_014.jpg <- sunflowers/10862313945_e8ed9202d9_m.jpg CC-BY by Upupa4me - https://www.flickr.com/photos/meanderingwa/10862313945/
+aycicegi_015.jpg <- sunflowers/11881770944_22b4f2f8f6_n.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/11881770944/
+aycicegi_016.jpg <- sunflowers/1217254584_4b3028b93d.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/1217254584/
+aycicegi_017.jpg <- sunflowers/12282924083_fb80aa17d4_n.jpg CC-BY by Clyde Robinson - https://www.flickr.com/photos/crobj/12282924083/
+aycicegi_018.jpg <- sunflowers/1240624822_4111dde542.jpg CC-BY by Rob Young - https://www.flickr.com/photos/rob-young/1240624822/
+aycicegi_019.jpg <- sunflowers/1240625276_fb3bd0c7b1.jpg CC-BY by Rob Young - https://www.flickr.com/photos/rob-young/1240625276/
+aycicegi_020.jpg <- sunflowers/1240626292_52cd5d7fb1_m.jpg CC-BY by Rob Young - https://www.flickr.com/photos/rob-young/1240626292/
+aycicegi_021.jpg <- sunflowers/1244774242_25a20d99a9.jpg CC-BY by ~Pawsitive~Candie_N - https://www.flickr.com/photos/scjn/1244774242/
+aycicegi_022.jpg <- sunflowers/12471290635_1f9e3aae16_n.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/12471290635/
+aycicegi_023.jpg <- sunflowers/12471441503_d188b5f31a_m.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/12471441503/
+aycicegi_024.jpg <- sunflowers/12471443383_b71e7a7480_m.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/12471443383/
+aycicegi_025.jpg <- sunflowers/12471791574_bb1be83df4.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/12471791574/
+aycicegi_026.jpg <- sunflowers/1267876087_a1b3c63dc9.jpg CC-BY by Jennifer Murawski - https://www.flickr.com/photos/jmurawski/1267876087/
+aycicegi_027.jpg <- sunflowers/127192624_afa3d9cb84.jpg CC-BY by cisc1970 - https://www.flickr.com/photos/franciscodaum/127192624/
+aycicegi_028.jpg <- sunflowers/1297092593_e573c0a3d6.jpg CC-BY by Justin Donnelly - https://www.flickr.com/photos/cochese/1297092593/
+aycicegi_029.jpg <- sunflowers/13095941995_9a66faa713_n.jpg CC-BY by capt_tain Tom - https://www.flickr.com/photos/87744089@N08/13095941995/
+aycicegi_030.jpg <- sunflowers/13096076565_72c2c60875_n.jpg CC-BY by capt_tain Tom - https://www.flickr.com/photos/87744089@N08/13096076565/
+aycicegi_031.jpg <- sunflowers/13117907313_86c99c6441.jpg CC-BY by capt_tain Tom - https://www.flickr.com/photos/87744089@N08/13117907313/
+aycicegi_032.jpg <- sunflowers/1314584013_fe935fdeb1_n.jpg CC-BY by Randi Hausken - https://www.flickr.com/photos/randihausken/1314584013/
+aycicegi_033.jpg <- sunflowers/13354458753_7b586f7c95_n.jpg CC-BY by themostinept - https://www.flickr.com/photos/46123010@N04/13354458753/
+aycicegi_034.jpg <- sunflowers/13648603305_1268eda8b7_n.jpg CC-BY by Lola Audu - https://www.flickr.com/photos/auduhomes/13648603305/
+aycicegi_035.jpg <- sunflowers/1379256773_bb2eb0d95b_n.jpg CC-BY by Dan Brady - https://www.flickr.com/photos/djbrady/1379256773/
+aycicegi_036.jpg <- sunflowers/13959937305_2f5c532886_n.jpg CC-BY by photobeppus - https://www.flickr.com/photos/photobeppus/13959937305/
+aycicegi_037.jpg <- sunflowers/14121915990_4b76718077_m.jpg CC-BY by Janice Marie Foote - https://www.flickr.com/photos/jmf1007/14121915990/
+aycicegi_038.jpg <- sunflowers/14144522269_bc20029375_m.jpg CC-BY by A_Peach - https://www.flickr.com/photos/a_peach/14144522269/
+aycicegi_039.jpg <- sunflowers/1419608016_707b887337_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/1419608016/
+aycicegi_040.jpg <- sunflowers/14244273988_a7484f18b7_m.jpg CC-BY by Robert Nunnally - https://www.flickr.com/photos/46183897@N00/14244273988/
+aycicegi_041.jpg <- sunflowers/14244410747_22691ece4a_n.jpg CC-BY by Robert Nunnally - https://www.flickr.com/photos/46183897@N00/14244410747/
+aycicegi_042.jpg <- sunflowers/14266917699_91b207888e.jpg CC-BY by Craig ONeal - https://www.flickr.com/photos/craigoneal/14266917699/
+aycicegi_043.jpg <- sunflowers/14348961225_09bd803317_n.jpg CC-BY by David Wilson - https://www.flickr.com/photos/davidwilson1949/14348961225/
+aycicegi_044.jpg <- sunflowers/14397276020_49f9423614.jpg CC-BY by jeffreyw - https://www.flickr.com/photos/jeffreyww/14397276020/
+aycicegi_045.jpg <- sunflowers/14460075029_5cd715bb72_m.jpg CC-BY by Forsaken Fotos - https://www.flickr.com/photos/55229469@N07/14460075029/
+aycicegi_046.jpg <- sunflowers/14460081668_eda8795693_m.jpg CC-BY by Forsaken Fotos - https://www.flickr.com/photos/55229469@N07/14460081668/
+aycicegi_047.jpg <- sunflowers/14472246629_72373111e6_m.jpg CC-BY by Forsaken Fotos - https://www.flickr.com/photos/55229469@N07/14472246629/
+aycicegi_048.jpg <- sunflowers/145303599_2627e23815_n.jpg CC-BY by asdfawev - https://www.flickr.com/photos/bcballard/145303599/
+aycicegi_049.jpg <- sunflowers/14623719696_1bb7970208_n.jpg CC-BY by Forsaken Fotos - https://www.flickr.com/photos/55229469@N07/14623719696/
+aycicegi_050.jpg <- sunflowers/14623720226_aeeac66e0a_n.jpg CC-BY by Forsaken Fotos - https://www.flickr.com/photos/55229469@N07/14623720226/
+aycicegi_051.jpg <- sunflowers/14646279002_9cdf97be97_n.jpg CC-BY by Forsaken Fotos - https://www.flickr.com/photos/55229469@N07/14646279002/
+aycicegi_052.jpg <- sunflowers/14646280372_dd50be16e4_n.jpg CC-BY by Forsaken Fotos - https://www.flickr.com/photos/55229469@N07/14646280372/
+aycicegi_053.jpg <- sunflowers/14646281372_5f13794b47.jpg CC-BY by Forsaken Fotos - https://www.flickr.com/photos/55229469@N07/14646281372/
+aycicegi_054.jpg <- sunflowers/14646282112_447cc7d1f9.jpg CC-BY by Forsaken Fotos - https://www.flickr.com/photos/55229469@N07/14646282112/
+aycicegi_055.jpg <- sunflowers/14646283472_50a3ae1395.jpg CC-BY by Forsaken Fotos - https://www.flickr.com/photos/55229469@N07/14646283472/
+aycicegi_056.jpg <- sunflowers/14678298676_6db8831ee6_m.jpg CC-BY by Forsaken Fotos - https://www.flickr.com/photos/55229469@N07/14678298676/
+aycicegi_057.jpg <- sunflowers/14698136411_23bdcff7bf_n.jpg CC-BY by Forsaken Fotos - https://www.flickr.com/photos/55229469@N07/14698136411/
+aycicegi_058.jpg <- sunflowers/14741812319_e1d32ffb84_n.jpg CC-BY by Ron Cogswell - https://www.flickr.com/photos/22711505@N05/14741812319/
+aycicegi_059.jpg <- sunflowers/14741813010_5d44e33088_n.jpg CC-BY by Ron Cogswell - https://www.flickr.com/photos/22711505@N05/14741813010/
+aycicegi_060.jpg <- sunflowers/14741813110_94964c39e2_n.jpg CC-BY by Ron Cogswell - https://www.flickr.com/photos/22711505@N05/14741813110/
+aycicegi_061.jpg <- sunflowers/14741866338_bdc8bfc8d5_n.jpg CC-BY by Ron Cogswell - https://www.flickr.com/photos/22711505@N05/14741866338/
+aycicegi_062.jpg <- sunflowers/14741907467_fab96f3b2b_n.jpg CC-BY by Ron Cogswell - https://www.flickr.com/photos/22711505@N05/14741907467/
+aycicegi_063.jpg <- sunflowers/147804446_ef9244c8ce_m.jpg CC-BY by bongo vongo - https://www.flickr.com/photos/jabbarman/147804446/
+aycicegi_064.jpg <- sunflowers/14814264272_4b39a102f9_n.jpg CC-BY by Anthony Quintano - https://www.flickr.com/photos/quintanomedia/14814264272/
+aycicegi_065.jpg <- sunflowers/1484598527_579a272f53.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/1484598527/
+aycicegi_066.jpg <- sunflowers/1485456230_58d8e45e88.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/1485456230/
+aycicegi_067.jpg <- sunflowers/14858674096_ed0fc1a130.jpg CC-BY by travel oriented - https://www.flickr.com/photos/traveloriented/14858674096/
+aycicegi_068.jpg <- sunflowers/14881304632_54a9dfb8be.jpg CC-BY by travel oriented - https://www.flickr.com/photos/traveloriented/14881304632/
+aycicegi_069.jpg <- sunflowers/14889392928_9742aed45b_m.jpg CC-BY by Mike Mozart - https://www.flickr.com/photos/jeepersmedia/14889392928/
+aycicegi_070.jpg <- sunflowers/14889779907_3d401bbac7_m.jpg CC-BY by Andy Hay - https://www.flickr.com/photos/andyhay/14889779907/
+aycicegi_071.jpg <- sunflowers/14901528533_ac1ce09063.jpg CC-BY by travel oriented - https://www.flickr.com/photos/traveloriented/14901528533/
+aycicegi_072.jpg <- sunflowers/14921668662_3ffc5b9db3_n.jpg CC-BY by capt_tain Tom - https://www.flickr.com/photos/87744089@N08/14921668662/
+aycicegi_073.jpg <- sunflowers/14925397351_c7f209d804_n.jpg CC-BY by Ron Cogswell - https://www.flickr.com/photos/22711505@N05/14925397351/
+aycicegi_074.jpg <- sunflowers/14925397651_97dcddc383_n.jpg CC-BY by Ron Cogswell - https://www.flickr.com/photos/22711505@N05/14925397651/
+aycicegi_075.jpg <- sunflowers/14925397761_46ecfa24e0.jpg CC-BY by Ron Cogswell - https://www.flickr.com/photos/22711505@N05/14925397761/
+aycicegi_076.jpg <- sunflowers/14925398301_55a180f919_n.jpg CC-BY by Ron Cogswell - https://www.flickr.com/photos/22711505@N05/14925398301/
+aycicegi_077.jpg <- sunflowers/14925398441_107f3e0304_n.jpg CC-BY by Ron Cogswell - https://www.flickr.com/photos/22711505@N05/14925398441/
+aycicegi_078.jpg <- sunflowers/14928117202_139d2142cc_n.jpg CC-BY by Ron Cogswell - https://www.flickr.com/photos/22711505@N05/14928117202/
+aycicegi_079.jpg <- sunflowers/14932787983_d6e05f2434_m.jpg CC-BY by Kristine Paulus - https://www.flickr.com/photos/kpaulus/14932787983/
+aycicegi_080.jpg <- sunflowers/14955545254_324cd4ee75.jpg CC-BY by Nick - https://www.flickr.com/photos/34517490@N00/14955545254/
+test_aycicegi_1.jpg <- sunflowers/14969295739_c132a08663_n.jpg CC-BY by Ben Smith - https://www.flickr.com/photos/benasmith71/14969295739/
+test_aycicegi_2.jpg <- sunflowers/15026703621_e15e9d55f0_n.jpg CC-BY by Ben Cremin - https://www.flickr.com/photos/bencremin/15026703621/
+test_aycicegi_3.jpg <- sunflowers/15030133005_9728102622_z.jpg CC-BY by fusion-of-horizons - https://www.flickr.com/photos/fusion_of_horizons/15030133005/
+test_aycicegi_4.jpg <- sunflowers/15042911059_b6153d94e7_n.jpg CC-BY by Mike Lewinski - https://www.flickr.com/photos/ikewinski/15042911059/
+test_aycicegi_5.jpg <- sunflowers/15043962658_dcf9dff5e9_n.jpg CC-BY by Samantha Forsberg - https://www.flickr.com/photos/74444001@N00/15043962658/
+lale_001.jpg <- tulips/100930342_92e8746431_n.jpg CC-BY by Jackie Curry - https://www.flickr.com/photos/octoberdog/100930342/
+lale_002.jpg <- tulips/10094729603_eeca3f2cb6.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/10094729603/
+lale_003.jpg <- tulips/10094731133_94a942463c.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/10094731133/
+lale_004.jpg <- tulips/10128546863_8de70c610d.jpg CC-BY by Scooter Lowrimore - https://www.flickr.com/photos/vesparado/10128546863/
+lale_005.jpg <- tulips/10163955604_ae0b830975_n.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/10163955604/
+lale_006.jpg <- tulips/10164073235_f29931d91e.jpg CC-BY by Jocelyn Kinghorn - https://www.flickr.com/photos/joceykinghorn/10164073235/
+lale_007.jpg <- tulips/10686568196_b1915544a8.jpg CC-BY by Kelly Hunter - https://www.flickr.com/photos/inspirekelly/10686568196/
+lale_008.jpg <- tulips/107693873_86021ac4ea_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/107693873/
+lale_009.jpg <- tulips/10791227_7168491604.jpg CC-BY by dcJohn - https://www.flickr.com/photos/dcjohn/10791227/
+lale_010.jpg <- tulips/10995953955_089572caf0.jpg CC-BY by David Merrett - https://www.flickr.com/photos/davehamster/10995953955/
+lale_011.jpg <- tulips/110147301_ad921e2828.jpg CC-BY by julie - https://www.flickr.com/photos/roosterfarm/110147301/
+lale_012.jpg <- tulips/112334842_3ecf7585dd.jpg CC-BY by Claudia A. De La Garza - https://www.flickr.com/photos/cadelagarza/112334842/
+lale_013.jpg <- tulips/112428665_d8f3632f36_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/112428665/
+lale_014.jpg <- tulips/112428919_f0c5ad7d9d_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/112428919/
+lale_015.jpg <- tulips/112650879_82adc2cc04_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/112650879/
+lale_016.jpg <- tulips/112651128_7b5d39a346_m.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/112651128/
+lale_017.jpg <- tulips/112951022_4892b1348b_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/112951022/
+lale_018.jpg <- tulips/112951086_150a59d499_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/112951086/
+lale_019.jpg <- tulips/113291410_1bdc718ed8_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/113291410/
+lale_020.jpg <- tulips/113902743_8f537f769b_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/113902743/
+lale_021.jpg <- tulips/113960470_38fab8f2fb_m.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/113960470/
+lale_022.jpg <- tulips/11441893003_ab83672800.jpg CC-BY by Elvert Barnes - https://www.flickr.com/photos/perspective/11441893003/
+lale_023.jpg <- tulips/11614202956_1dcf1c96a1.jpg CC-BY by Petras Gagilas - https://www.flickr.com/photos/gagilas/11614202956/
+lale_024.jpg <- tulips/116343334_9cb4acdc57_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/116343334/
+lale_025.jpg <- tulips/11746080_963537acdc.jpg CC-BY by Dan Kamminga - https://www.flickr.com/photos/dankamminga/11746080/
+lale_026.jpg <- tulips/11746276_de3dec8201.jpg CC-BY by Dan Kamminga - https://www.flickr.com/photos/dankamminga/11746276/
+lale_027.jpg <- tulips/11746367_d23a35b085_n.jpg CC-BY by Dan Kamminga - https://www.flickr.com/photos/dankamminga/11746367/
+lale_028.jpg <- tulips/11746452_5bc1749a36.jpg CC-BY by Dan Kamminga - https://www.flickr.com/photos/dankamminga/11746452/
+lale_029.jpg <- tulips/11746548_26b3256922_n.jpg CC-BY by Dan Kamminga - https://www.flickr.com/photos/dankamminga/11746548/
+lale_030.jpg <- tulips/12024561754_ce9667e4dc_n.jpg CC-BY by tcfairyqueen - https://www.flickr.com/photos/tcfairyqueen/12024561754/
+lale_031.jpg <- tulips/12025038686_7f10811d4b_n.jpg CC-BY by tcfairyqueen - https://www.flickr.com/photos/tcfairyqueen/12025038686/
+lale_032.jpg <- tulips/12025042086_78bafc0eb6_n.jpg CC-BY by tcfairyqueen - https://www.flickr.com/photos/tcfairyqueen/12025042086/
+lale_033.jpg <- tulips/12163418275_bd6a1edd61.jpg CC-BY by Debbie Long - https://www.flickr.com/photos/98602044@N05/12163418275/
+lale_034.jpg <- tulips/122450705_9885fff3c4_n.jpg CC-BY by Procsilas Moscas - https://www.flickr.com/photos/procsilas/122450705/
+lale_035.jpg <- tulips/12517756805_56b74be742.jpg CC-BY by Simon Watson - https://www.flickr.com/photos/simonwatsonphotography/12517756805/
+lale_036.jpg <- tulips/12548574923_5e90f4ceea.jpg CC-BY by Matthias Bachmann - https://www.flickr.com/photos/matthiasb2009/12548574923/
+lale_037.jpg <- tulips/12557176134_ecbf15885b.jpg CC-BY by Matthias Bachmann - https://www.flickr.com/photos/matthiasb2009/12557176134/
+lale_038.jpg <- tulips/12584810723_c97d00fcfd.jpg CC-BY by www.tOrange.biz Valdemar Fishmen - https://www.flickr.com/photos/torange-biz/12584810723/
+lale_039.jpg <- tulips/12616825773_9aa4245b57_n.jpg CC-BY by Erich Ferdinand - https://www.flickr.com/photos/erix/12616825773/
+lale_040.jpg <- tulips/12764617214_12211c6a0c_m.jpg CC-BY by Sergey Urzhumskov - https://www.flickr.com/photos/kinbot/12764617214/
+lale_041.jpg <- tulips/12873145295_438b8197a7_n.jpg CC-BY by Leimenide - https://www.flickr.com/photos/24350382@N07/12873145295/
+lale_042.jpg <- tulips/12883412424_cb5086b43f_n.jpg CC-BY by Robert Couse-Baker - https://www.flickr.com/photos/29233640@N07/12883412424/
+lale_043.jpg <- tulips/12916017805_1cde91a891_n.jpg CC-BY by Mike Mozart - https://www.flickr.com/photos/jeepersmedia/12916017805/
+lale_044.jpg <- tulips/12916135413_dafcf3089e_n.jpg CC-BY by Mike Mozart - https://www.flickr.com/photos/jeepersmedia/12916135413/
+lale_045.jpg <- tulips/12916441224_2ed63596f8_n.jpg CC-BY by Mike Mozart - https://www.flickr.com/photos/jeepersmedia/12916441224/
+lale_046.jpg <- tulips/12934201824_1c8b5171fb_m.jpg CC-BY by Julie anne Johnson - https://www.flickr.com/photos/pyride/12934201824/
+lale_047.jpg <- tulips/12949131454_4d3392f4dd_n.jpg CC-BY by Martin Fisch - https://www.flickr.com/photos/marfis75/12949131454/
+lale_048.jpg <- tulips/130684927_a05164ba13_m.jpg CC-BY by Hisakuni Fujimoto - https://www.flickr.com/photos/hisa/130684927/
+lale_049.jpg <- tulips/130684941_d1abfa3be6_m.jpg CC-BY by Hisakuni Fujimoto - https://www.flickr.com/photos/hisa/130684941/
+lale_050.jpg <- tulips/130685040_3c2fcec63e_n.jpg CC-BY by Hisakuni Fujimoto - https://www.flickr.com/photos/hisa/130685040/
+lale_051.jpg <- tulips/130685245_dcdd23836f_m.jpg CC-BY by Hisakuni Fujimoto - https://www.flickr.com/photos/hisa/130685245/
+lale_052.jpg <- tulips/130685347_afbffe3afa_n.jpg CC-BY by Hisakuni Fujimoto - https://www.flickr.com/photos/hisa/130685347/
+lale_053.jpg <- tulips/13176521023_4d7cc74856_m.jpg CC-BY by Samantha Forsberg - https://www.flickr.com/photos/74444001@N00/13176521023/
+lale_054.jpg <- tulips/13176576813_50e77cc1d9.jpg CC-BY by Samantha Forsberg - https://www.flickr.com/photos/74444001@N00/13176576813/
+lale_055.jpg <- tulips/13197345653_0f685b3c97_n.jpg CC-BY by Mark Freeth - https://www.flickr.com/photos/freetheimage/13197345653/
+lale_056.jpg <- tulips/132538272_63658146d9_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/132538272/
+lale_057.jpg <- tulips/132538273_335240fe5b_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/132538273/
+lale_058.jpg <- tulips/13289268363_b9337d751e.jpg CC-BY by David Goehring - https://www.flickr.com/photos/carbonnyc/13289268363/
+lale_059.jpg <- tulips/133692329_c1150ed811_n.jpg CC-BY by Maura McDonnell - https://www.flickr.com/photos/mauramcdonnell/133692329/
+lale_060.jpg <- tulips/133858239_3eaa8a91fd_n.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/133858239/
+lale_061.jpg <- tulips/133960364_d87f883c15_n.jpg CC-BY by Pawel Loj - https://www.flickr.com/photos/limaoscarjuliet/133960364/
+lale_062.jpg <- tulips/134143359_71fa8dd9a4.jpg CC-BY by liz west - https://www.flickr.com/photos/calliope/134143359/
+lale_063.jpg <- tulips/13471563274_471fc1db33_m.jpg CC-BY by nikontino - https://www.flickr.com/photos/nikontino/13471563274/
+lale_064.jpg <- tulips/13472141763_f2517e7f0d.jpg CC-BY by nikontino - https://www.flickr.com/photos/nikontino/13472141763/
+lale_065.jpg <- tulips/13472387874_d844478dbb.jpg CC-BY by nikontino - https://www.flickr.com/photos/nikontino/13472387874/
+lale_066.jpg <- tulips/13472393854_b2530f7029_n.jpg CC-BY by nikontino - https://www.flickr.com/photos/nikontino/13472393854/
+lale_067.jpg <- tulips/13509967925_eaaeefa396_m.jpg CC-BY by nikontino - https://www.flickr.com/photos/nikontino/13509967925/
+lale_068.jpg <- tulips/13509973805_bda5fa8982.jpg CC-BY by nikontino - https://www.flickr.com/photos/nikontino/13509973805/
+lale_069.jpg <- tulips/13510057763_01b832d919.jpg CC-BY by nikontino - https://www.flickr.com/photos/nikontino/13510057763/
+lale_070.jpg <- tulips/13510068773_c925c5517c.jpg CC-BY by nikontino - https://www.flickr.com/photos/nikontino/13510068773/
+lale_071.jpg <- tulips/13513616525_2ee0f049e1.jpg CC-BY by nikontino - https://www.flickr.com/photos/nikontino/13513616525/
+lale_072.jpg <- tulips/13513644515_a51470b899.jpg CC-BY by nikontino - https://www.flickr.com/photos/nikontino/13513644515/
+lale_073.jpg <- tulips/13513846963_c3d5e9fb1d_n.jpg CC-BY by nikontino - https://www.flickr.com/photos/nikontino/13513846963/
+lale_074.jpg <- tulips/13513851673_9d813dc7b0.jpg CC-BY by nikontino - https://www.flickr.com/photos/nikontino/13513851673/
+lale_075.jpg <- tulips/13514131694_d91da4f4fc.jpg CC-BY by nikontino - https://www.flickr.com/photos/nikontino/13514131694/
+lale_076.jpg <- tulips/13514136074_ab1b827e4f.jpg CC-BY by nikontino - https://www.flickr.com/photos/nikontino/13514136074/
+lale_077.jpg <- tulips/13529687904_3d60abb479_n.jpg CC-BY by Bill Abbott - https://www.flickr.com/photos/wbaiv/13529687904/
+lale_078.jpg <- tulips/13530687085_9b515735ef_m.jpg CC-BY by Bill Abbott - https://www.flickr.com/photos/wbaiv/13530687085/
+lale_079.jpg <- tulips/13530690445_9f1f5cf43a_n.jpg CC-BY by Bill Abbott - https://www.flickr.com/photos/wbaiv/13530690445/
+lale_080.jpg <- tulips/13530786873_0d34880300_n.jpg CC-BY by Bill Abbott - https://www.flickr.com/photos/wbaiv/13530786873/
+test_lale_1.jpg <- tulips/13530796853_e5993f57d6_n.jpg CC-BY by Bill Abbott - https://www.flickr.com/photos/wbaiv/13530796853/
+test_lale_2.jpg <- tulips/13531001134_72052100e1_m.jpg CC-BY by Bill Abbott - https://www.flickr.com/photos/wbaiv/13531001134/
+test_lale_3.jpg <- tulips/13531007054_c88deaf302_n.jpg CC-BY by Bill Abbott - https://www.flickr.com/photos/wbaiv/13531007054/
+test_lale_4.jpg <- tulips/1353748522_b9c630b162.jpg CC-BY by clpo13 - https://www.flickr.com/photos/clpo13/1353748522/
+test_lale_5.jpg <- tulips/13539384593_23449f7332_n.jpg CC-BY by nikontino - https://www.flickr.com/photos/nikontino/13539384593/
