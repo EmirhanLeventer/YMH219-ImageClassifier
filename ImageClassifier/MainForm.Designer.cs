@@ -38,6 +38,13 @@ partial class MainForm
         lvScores = new ListView();
         colCategory = new ColumnHeader();
         colProbability = new ColumnHeader();
+        lblHistory = new Label();
+        lvHistory = new ListView();
+        colFile = new ColumnHeader();
+        colHistoryCategory = new ColumnHeader();
+        colHistoryConfidence = new ColumnHeader();
+        btnPredictFolder = new Button();
+        btnSaveResults = new Button();
         lblStatus = new Label();
         ((System.ComponentModel.ISupportInitialize)picImage).BeginInit();
         grpResult.SuspendLayout();
@@ -77,9 +84,33 @@ partial class MainForm
         btnSelectImage.UseVisualStyleBackColor = true;
         btnSelectImage.Click += btnSelectImage_Click;
         //
+        // btnPredictFolder
+        //
+        btnPredictFolder.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+        btnPredictFolder.Location = new Point(158, 484);
+        btnPredictFolder.Name = "btnPredictFolder";
+        btnPredictFolder.Size = new Size(160, 32);
+        btnPredictFolder.TabIndex = 3;
+        btnPredictFolder.Text = "Klasörü Tahmin Et...";
+        btnPredictFolder.UseVisualStyleBackColor = true;
+        btnPredictFolder.Click += btnPredictFolder_Click;
+        //
+        // btnSaveResults
+        //
+        btnSaveResults.Anchor = AnchorStyles.Bottom | AnchorStyles.Left;
+        btnSaveResults.Location = new Point(324, 484);
+        btnSaveResults.Name = "btnSaveResults";
+        btnSaveResults.Size = new Size(150, 32);
+        btnSaveResults.TabIndex = 4;
+        btnSaveResults.Text = "Sonuçları Kaydet...";
+        btnSaveResults.UseVisualStyleBackColor = true;
+        btnSaveResults.Click += btnSaveResults_Click;
+        //
         // grpResult
         //
         grpResult.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Right;
+        grpResult.Controls.Add(lvHistory);
+        grpResult.Controls.Add(lblHistory);
         grpResult.Controls.Add(lvScores);
         grpResult.Controls.Add(lblScores);
         grpResult.Controls.Add(lblConfidence);
@@ -87,7 +118,7 @@ partial class MainForm
         grpResult.Location = new Point(548, 12);
         grpResult.Name = "grpResult";
         grpResult.Size = new Size(340, 504);
-        grpResult.TabIndex = 3;
+        grpResult.TabIndex = 5;
         grpResult.TabStop = false;
         grpResult.Text = "Tahmin Sonucu";
         //
@@ -142,6 +173,46 @@ partial class MainForm
         colProbability.TextAlign = HorizontalAlignment.Right;
         colProbability.Width = 110;
         //
+        // lblHistory
+        //
+        lblHistory.AutoSize = true;
+        lblHistory.Location = new Point(12, 266);
+        lblHistory.Name = "lblHistory";
+        lblHistory.Size = new Size(170, 15);
+        lblHistory.TabIndex = 4;
+        lblHistory.Text = "Tahmin geçmişi (seçince gösterilir):";
+        //
+        // lvHistory
+        //
+        lvHistory.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Left;
+        lvHistory.Columns.AddRange(new ColumnHeader[] { colFile, colHistoryCategory, colHistoryConfidence });
+        lvHistory.FullRowSelect = true;
+        lvHistory.HeaderStyle = ColumnHeaderStyle.Nonclickable;
+        lvHistory.Location = new Point(12, 286);
+        lvHistory.MultiSelect = false;
+        lvHistory.Name = "lvHistory";
+        lvHistory.Size = new Size(316, 206);
+        lvHistory.TabIndex = 5;
+        lvHistory.UseCompatibleStateImageBehavior = false;
+        lvHistory.View = View.Details;
+        lvHistory.SelectedIndexChanged += lvHistory_SelectedIndexChanged;
+        //
+        // colFile
+        //
+        colFile.Text = "Dosya";
+        colFile.Width = 150;
+        //
+        // colHistoryCategory
+        //
+        colHistoryCategory.Text = "Tahmin";
+        colHistoryCategory.Width = 95;
+        //
+        // colHistoryConfidence
+        //
+        colHistoryConfidence.Text = "Güven";
+        colHistoryConfidence.TextAlign = HorizontalAlignment.Right;
+        colHistoryConfidence.Width = 55;
+        //
         // lblStatus
         //
         lblStatus.Anchor = AnchorStyles.Bottom | AnchorStyles.Left | AnchorStyles.Right;
@@ -149,7 +220,7 @@ partial class MainForm
         lblStatus.Location = new Point(12, 526);
         lblStatus.Name = "lblStatus";
         lblStatus.Size = new Size(876, 24);
-        lblStatus.TabIndex = 4;
+        lblStatus.TabIndex = 6;
         lblStatus.Text = "Hazır";
         lblStatus.TextAlign = ContentAlignment.MiddleLeft;
         //
@@ -160,6 +231,8 @@ partial class MainForm
         ClientSize = new Size(900, 560);
         Controls.Add(lblStatus);
         Controls.Add(grpResult);
+        Controls.Add(btnSaveResults);
+        Controls.Add(btnPredictFolder);
         Controls.Add(btnSelectImage);
         Controls.Add(lblFile);
         Controls.Add(picImage);
@@ -186,5 +259,12 @@ partial class MainForm
     private ListView lvScores;
     private ColumnHeader colCategory;
     private ColumnHeader colProbability;
+    private Label lblHistory;
+    private ListView lvHistory;
+    private ColumnHeader colFile;
+    private ColumnHeader colHistoryCategory;
+    private ColumnHeader colHistoryConfidence;
+    private Button btnPredictFolder;
+    private Button btnSaveResults;
     private Label lblStatus;
 }
