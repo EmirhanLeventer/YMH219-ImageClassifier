@@ -18,8 +18,16 @@ public partial class MainForm : Form
         lblStatus.Text = "Model yükleniyor...";
         Refresh();
 
-        _predictor = new ImagePredictor(_modelPath);
-        lblStatus.Text = $"Model yüklendi ({_predictor.CategoryCount} kategori). Bir görüntü seçin.";
+        try
+        {
+            _predictor = new ImagePredictor(_modelPath);
+            ShowStatus($"Model yüklendi ({_predictor.CategoryCount} kategori). Bir görüntü seçin.", false);
+        }
+        catch (ClassifierException ex)
+        {
+            ShowStatus("Model yüklenemedi! Tahmin yapılamaz.", true);
+            ShowError(ex.Message);
+        }
     }
 
     private void btnSelectImage_Click(object? sender, EventArgs e)
@@ -30,8 +38,17 @@ public partial class MainForm : Form
         if (dialog.ShowDialog() != DialogResult.OK)
             return;
 
-        ShowImage(dialog.FileName);
-        PredictImage(dialog.FileName);
+        try
+        {
+            ShowImage(dialog.FileName);
+            PredictImage(dialog.FileName);
+        }
+        catch (ClassifierException ex)
+        {
+            ClearResult();
+            ShowStatus("Hata: " + ex.Message.Split('\n')[0], true);
+            ShowError(ex.Message);
+        }
     }
 
     /// <summary>
@@ -39,6 +56,8 @@ public partial class MainForm : Form
     /// </summary>
     private void ShowImage(string path)
     {
+        ImagePredictor.CheckImageFile(path);
+
         using (var stream = File.OpenRead(path))
         using (var image = Image.FromStream(stream))
         {
@@ -52,11 +71,31 @@ public partial class MainForm : Form
     private void PredictImage(string path)
     {
         if (_predictor == null)
-            return;
+            throw new ClassifierException("Model yüklenemediği için tahmin yapılamıyor.\nModel dosyası: " + _modelPath);
 
         PredictionResult result = _predictor.Predict(path);
         lblPrediction.Text = "Tahmin: " + result.Category;
         lblConfidence.Text = $"Güven: %{result.Confidence * 100:0.0}";
-        lblStatus.Text = "Tahmin tamamlandı: " + Path.GetFileName(path);
+        ShowStatus("Tahmin tamamlandı: " + Path.GetFileName(path), false);
+    }
+
+    private void ClearResult()
+    {
+        picImage.Image?.Dispose();
+        picImage.Image = null;
+        lblFile.Text = "Henüz görüntü seçilmedi.";
+        lblPrediction.Text = "Tahmin: -";
+        lblConfidence.Text = "Güven: -";
+    }
+
+    private void ShowStatus(string text, bool isError)
+    {
+        lblStatus.Text = text;
+        lblStatus.ForeColor = isError ? Color.Firebrick : SystemColors.ControlText;
+    }
+
+    private void ShowError(string message)
+    {
+        MessageBox.Show(this, message, "Hata", MessageBoxButtons.OK, MessageBoxIcon.Error);
     }
 }
