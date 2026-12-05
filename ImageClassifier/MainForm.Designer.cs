@@ -34,6 +34,10 @@ partial class MainForm
         grpResult = new GroupBox();
         lblConfidence = new Label();
         lblPrediction = new Label();
+        lblScores = new Label();
+        lvScores = new ListView();
+        colCategory = new ColumnHeader();
+        colProbability = new ColumnHeader();
         lblStatus = new Label();
         ((System.ComponentModel.ISupportInitialize)picImage).BeginInit();
         grpResult.SuspendLayout();
@@ -76,6 +80,8 @@ partial class MainForm
         // grpResult
         //
         grpResult.Anchor = AnchorStyles.Top | AnchorStyles.Bottom | AnchorStyles.Right;
+        grpResult.Controls.Add(lvScores);
+        grpResult.Controls.Add(lblScores);
         grpResult.Controls.Add(lblConfidence);
         grpResult.Controls.Add(lblPrediction);
         grpResult.Location = new Point(548, 12);
@@ -102,6 +108,39 @@ partial class MainForm
         lblConfidence.Size = new Size(316, 26);
         lblConfidence.TabIndex = 1;
         lblConfidence.Text = "Güven: -";
+        //
+        // lblScores
+        //
+        lblScores.AutoSize = true;
+        lblScores.Location = new Point(12, 104);
+        lblScores.Name = "lblScores";
+        lblScores.Size = new Size(160, 15);
+        lblScores.TabIndex = 2;
+        lblScores.Text = "Tüm kategorilerin olasılıkları:";
+        //
+        // lvScores
+        //
+        lvScores.Columns.AddRange(new ColumnHeader[] { colCategory, colProbability });
+        lvScores.FullRowSelect = true;
+        lvScores.HeaderStyle = ColumnHeaderStyle.Nonclickable;
+        lvScores.Location = new Point(12, 124);
+        lvScores.MultiSelect = false;
+        lvScores.Name = "lvScores";
+        lvScores.Size = new Size(316, 130);
+        lvScores.TabIndex = 3;
+        lvScores.UseCompatibleStateImageBehavior = false;
+        lvScores.View = View.Details;
+        //
+        // colCategory
+        //
+        colCategory.Text = "Kategori";
+        colCategory.Width = 180;
+        //
+        // colProbability
+        //
+        colProbability.Text = "Olasılık";
+        colProbability.TextAlign = HorizontalAlignment.Right;
+        colProbability.Width = 110;
         //
         // lblStatus
         //
@@ -131,6 +170,7 @@ partial class MainForm
         Load += MainForm_Load;
         ((System.ComponentModel.ISupportInitialize)picImage).EndInit();
         grpResult.ResumeLayout(false);
+        grpResult.PerformLayout();
         ResumeLayout(false);
     }
 
@@ -142,5 +182,9 @@ partial class MainForm
     private GroupBox grpResult;
     private Label lblConfidence;
     private Label lblPrediction;
+    private Label lblScores;
+    private ListView lvScores;
+    private ColumnHeader colCategory;
+    private ColumnHeader colProbability;
     private Label lblStatus;
 }

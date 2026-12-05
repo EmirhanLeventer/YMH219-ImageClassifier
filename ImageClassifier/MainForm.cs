@@ -76,6 +76,17 @@ public partial class MainForm : Form
         PredictionResult result = _predictor.Predict(path);
         lblPrediction.Text = "Tahmin: " + result.Category;
         lblConfidence.Text = $"Güven: %{result.Confidence * 100:0.0}";
+
+        // Tüm kategoriler, en olasıdan en az olasıya
+        lvScores.Items.Clear();
+        foreach (var score in result.AllScores)
+        {
+            var item = new ListViewItem(score.Category);
+            item.SubItems.Add($"%{score.Probability * 100:0.0}");
+            lvScores.Items.Add(item);
+        }
+        lvScores.Items[0].Font = new Font(lvScores.Font, FontStyle.Bold);
+
         ShowStatus("Tahmin tamamlandı: " + Path.GetFileName(path), false);
     }
 
@@ -86,6 +97,7 @@ public partial class MainForm : Form
         lblFile.Text = "Henüz görüntü seçilmedi.";
         lblPrediction.Text = "Tahmin: -";
         lblConfidence.Text = "Güven: -";
+        lvScores.Items.Clear();
     }
 
     private void ShowStatus(string text, bool isError)
