@@ -128,6 +128,7 @@ partial class MainForm
         Name = "MainForm";
         StartPosition = FormStartPosition.CenterScreen;
         Text = "Görüntü Sınıflandırma (ML.NET)";
+        Load += MainForm_Load;
         ((System.ComponentModel.ISupportInitialize)picImage).EndInit();
         grpResult.ResumeLayout(false);
         ResumeLayout(false);

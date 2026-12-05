@@ -5,9 +5,21 @@ namespace ImageClassifier;
 /// </summary>
 public partial class MainForm : Form
 {
+    private readonly string _modelPath = Path.Combine(AppContext.BaseDirectory, "Model", "model.zip");
+    private ImagePredictor? _predictor;
+
     public MainForm()
     {
         InitializeComponent();
+    }
+
+    private void MainForm_Load(object? sender, EventArgs e)
+    {
+        lblStatus.Text = "Model yükleniyor...";
+        Refresh();
+
+        _predictor = new ImagePredictor(_modelPath);
+        lblStatus.Text = $"Model yüklendi ({_predictor.CategoryCount} kategori). Bir görüntü seçin.";
     }
 
     private void btnSelectImage_Click(object? sender, EventArgs e)
@@ -19,6 +31,7 @@ public partial class MainForm : Form
             return;
 
         ShowImage(dialog.FileName);
+        PredictImage(dialog.FileName);
     }
 
     /// <summary>
@@ -34,6 +47,16 @@ public partial class MainForm : Form
         }
 
         lblFile.Text = path;
-        lblStatus.Text = "Görüntü yüklendi: " + Path.GetFileName(path);
+    }
+
+    private void PredictImage(string path)
+    {
+        if (_predictor == null)
+            return;
+
+        PredictionResult result = _predictor.Predict(path);
+        lblPrediction.Text = "Tahmin: " + result.Category;
+        lblConfidence.Text = $"Güven: %{result.Confidence * 100:0.0}";
+        lblStatus.Text = "Tahmin tamamlandı: " + Path.GetFileName(path);
     }
 }

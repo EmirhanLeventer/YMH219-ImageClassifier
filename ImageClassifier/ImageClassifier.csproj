@@ -8,5 +8,16 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="Microsoft.ML" Version="6.0.0" />
+    <PackageReference Include="Microsoft.ML.ImageAnalytics" Version="6.0.0" />
+    <PackageReference Include="Microsoft.ML.Vision" Version="6.0.0" />
+    <PackageReference Include="SciSharp.TensorFlow.Redist" Version="2.16.0" />
+  </ItemGroup>
+
+  <!-- Egitilmis model, programin calistigi klasore kopyalanir -->
+  <ItemGroup>
+    <None Include="Model\model.zip" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
 
 </Project>
