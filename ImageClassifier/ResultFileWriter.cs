@@ -9,9 +9,9 @@ public static class ResultFileWriter
 {
     public static void Save(string path, List<PredictionResult> results)
     {
-        var lines = new List<string> { "Dosya;Tahmin;Guven (%);Tarih" };
+        var lines = new List<string> { "Dosya;Tahmin;Guven (%);Tahmin Zamani" };
         foreach (PredictionResult r in results)
-            lines.Add($"{Path.GetFileName(r.FilePath)};{r.Category};{r.Confidence * 100:0.0};{DateTime.Now:dd.MM.yyyy HH:mm}");
+            lines.Add($"{Path.GetFileName(r.FilePath)};{r.Category};{r.Confidence * 100:0.0};{r.PredictedAt:dd.MM.yyyy HH:mm:ss}");
 
         try
         {

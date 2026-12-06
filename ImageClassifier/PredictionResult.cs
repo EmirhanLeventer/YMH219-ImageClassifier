@@ -8,6 +8,7 @@ public class PredictionResult
     public string FilePath { get; }
     public string Category { get; }
     public float Confidence { get; }
+    public DateTime PredictedAt { get; } = DateTime.Now;
 
     /// <summary>Tüm kategoriler, olasılığı büyükten küçüğe sıralı.</summary>
     public List<(string Category, float Probability)> AllScores { get; }

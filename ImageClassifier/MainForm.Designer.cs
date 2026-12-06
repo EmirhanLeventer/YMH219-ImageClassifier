@@ -200,7 +200,7 @@ partial class MainForm
         // colFile
         //
         colFile.Text = "Dosya";
-        colFile.Width = 150;
+        colFile.Width = 140;
         //
         // colHistoryCategory
         //
